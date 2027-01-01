@@ -25,8 +25,7 @@ HandPractice 将 MusicXML 乐谱转化为可同步播放的五线谱与三维钢
 
 ## Credits
 
-本项目借鉴并适配 Hand-thesia 的指法与程序化运动，使用 Google GNM Body 衍生手部资产、Three.js、OpenSheetMusicDisplay、SpessaSynth 和 FreePats 音源。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [licenses/](licenses/)。
-
+本项目借鉴并适配 Hand-thesia 的指法与程序化运动，使用 Google GNM Body 衍生手部资产、Three.js、OpenSheetMusicDisplay、SpessaSynth 和 FreePats 音源。
 ## License
 
 HandPractice 自身包含的代码与文档采用 [MIT License](LICENSE)。第三方组件及其资产继续适用各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [licenses/](licenses/)。
