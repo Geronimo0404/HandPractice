@@ -5,6 +5,8 @@
 
 HandPractice 将 MusicXML 乐谱转化为可同步播放的五线谱与三维钢琴演奏，并通过实体键盘的 USB MIDI 输入进行跟弹。它的核心是乐谱解析、指法规划与手部动作生成；本版主要展示这一技术路径。
 
+![HandPractice Demo 界面：曲目导入、三维双手示范、五线谱同步和播放控制](docs/images/handpractice-demo.png)
+
 ## 现在可以做什么 / Features
 
 - 导入 MusicXML/MXL文件，读取指法，若没有现成指法，则会自动生成指法。
