@@ -1,0 +1,11 @@
+HandPractice 0.7.0.10 - Audio credits
+
+Included: YDP Grand Piano (2016-08-04). Yamaha Disklavier Pro Piano Multisamples for OLPC recorded by Dr. Mikhail Krishtal and his team at Zenph Studios. FreePats SF2 by Roberto. CC BY 3.0. Original samples and SF2 unchanged. Filename shortened. See YDP.txt.
+Optional: Salamander Grand Piano V3, Alexander Holm. FreePats SF2 V3+20200602 by Roberto. CC BY 3.0. Original SF2 unchanged. Filename shortened. See optional archive licenses/Salamander.txt.
+Source https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html
+License https://creativecommons.org/licenses/by/3.0/
+
+SpessaSynth Core 4.4.16 by spessasus
+https://github.com/spessasus/spessasynth_core
+Apache License 2.0, see SpessaSynth.txt.
+The ui/spessa.js build bundles the SoundBank loader, logging and processor for the Web Worker. Compiled and minified with esbuild, excludes the optional Vorbis decoder (uncompressed PCM SF2 only). fflate 0.8.3 MIT license in fflate.txt.

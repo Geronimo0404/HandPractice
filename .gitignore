@@ -1,0 +1,11 @@
+runtime/
+soundfonts/*.sf2
+*.zip
+*.xmlhp
+__pycache__/
+*.py[cod]
+.venv/
+.env
+LastPractice/
+.DS_Store
+pianists/
