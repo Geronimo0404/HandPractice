@@ -7,15 +7,13 @@ HandPractice 将 MusicXML 乐谱转化为可同步播放的五线谱与三维钢
 
 ## 现在可以做什么 / Features
 
-- 导入 MusicXML/MXL、部分 MuseScore MSCZ 文件，自动生成或读取指法。
+- 导入 MusicXML/MXL文件，读取指法，若没有现成指法，则会自动生成指法。
 - 三维双手示范、俯视与侧视、与五线谱同步。支持调速、跳转、区间循环及单手练习。
-- 支持 USB MIDI 输入，在模拟琴键上反馈用户实际演奏；等待正确目标音符后前进，不模拟用户手部。
-- 按曲目缓存生成动作与练习记录，支持置顶、重命名、移除和保存独立 XMLHP 工程。
-- 使用本地采样音源；不需要云端 AI 或在线曲库。
+- 支持 USB MIDI 输入，在模拟琴键上反馈用户实际演奏。
 
 ## 在Windows上使用
 
-在 Releases 下载 `HandPractice-0.7.1.4-Demo-Windows-x64.zip`，完整解压，双击 `start.cmd`，保持命令窗口打开。使用支持 WebGL/Web MIDI 的 Edge 或 Chrome。打开默认的 A 小调练习即可查看示范；通过侧边栏导入自己的乐谱。点击播放观看示范，暂停状态直接弹琴可进入跟弹。
+在 Releases 下载 `HandPractice-0.7.1.4-Demo-Windows-x64.zip`，完整解压，双击 `start.cmd`，保持命令窗口打开。使用支持 WebGL/Web MIDI 的 Edge 或 Chrome。第一次连接 USB MIDI 输入时需要同意接入。
 
 ## 开发
 
