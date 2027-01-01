@@ -1,4 +1,4 @@
-# HandPractice — v0.7.1.4 Demo
+# HandPractice Demo
 
 **A local piano motion and interactive practice demonstration.**  
 本地运行的钢琴指法、三维手部演奏和实体琴跟弹演示。
@@ -28,25 +28,6 @@ HandPractice 将 MusicXML 乐谱转化为可同步播放的五线谱与三维钢
 
 开发测试位于 `tools/` 和 `tools/fixtures/`。最小验证：`python tools/smoke.py --http-only`、`python tools/sidebar_records_smoke.py`、`python tools/invalid_cache_smoke.py`、`node tools/invalid_interval_smoke.mjs`、`node tools/midi-hands.mjs`。需要 Node.js 18+。浏览器集成测试另需 Playwright 和可运行的 Chromium。
 
-## 项目结构 / Architecture
-
-- `backend/`：解析、指法、动作规划、骨骼重定向、持久化与动作缓存
-- `frontend/`：乐谱、3D、播放及 MIDI 用户界面
-- `shared/`：本地 HTTP 接口与 GNM 衍生手部网格资产
-- `examples/`：唯一随程序提供的 A 小调基础练习
-
-更多信息见 [architecture](docs/architecture-decoupled.md)。
-
-## Demo 限制 / Known limitations
-
-- 自动指法及动作是近似示范。大跨度、交叉与快速换位仍可能需要人工核对，不能代替教师指导。
-- 生成动作缺失或检测到触键不可靠时，受影响的手可能短暂隐藏；音乐与乐谱继续。部分复杂记谱仍有限制。
-- MIDI 跟弹重点是音高、和弦和持音关系，不提供完整节奏评分、手指识别或踏板训练。
-- 首次长谱导入可能等待；已生成动作后续可复用。本 Demo 并非声称支持所有乐谱。
-- 原始谱文件不自动修改。移除曲目将清除本地记录与缓存，已导出的工程及原始文件不受影响。
-
 ## Credits
 
-本项目借鉴并适配 Hand-thesia 的指法与程序化运动，使用 Google GNM Body 衍生手部资产、Three.js、OpenSheetMusicDisplay、SpessaSynth 和 FreePats 音源。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [licenses/](licenses/)。
-
-项目自行编写部分的公开许可由维护者在发布前确定；上游组件继续适用各自许可。
+本项目借鉴并适配 Hand-thesia 的指法与程序化运动，使用 Google GNM Body 衍生手部资产、Three.js、OpenSheetMusicDisplay、SpessaSynth 和 FreePats 音源。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [licenses/](licenses/)
