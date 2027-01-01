@@ -1,4 +1,4 @@
-# HandPractice Demo
+# HandPractice
 
 **A local piano motion and interactive practice demonstration.**  
 本地运行的钢琴指法、三维手部演奏和实体琴跟弹演示。
